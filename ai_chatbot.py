@@ -3,7 +3,7 @@ import sqlite3
 from openai import OpenAI
 
 
-client = OpenAI(api_key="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")
+client = OpenAI(api_key="your_api_key")
 DB_NAME = "erp.db"
 
 
